@@ -1,5 +1,7 @@
 ### 다음은 기본적인 카카오링크의 형식이다 url 대신 [kakaourl](https://github.com/idev-develop/KakaoBot/wiki/kakaourl%EC%97%90-%EA%B4%80%ED%95%98%EC%97%AC)을 넣을 수 있다
 
+대부분의 버튼이 있는 메시지 (돈 보내기 등) 이 이에 해당된다
+
     {
         'C': {
             'BUL': [ #버튼 리스트
