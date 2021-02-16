@@ -2,7 +2,7 @@
 
 대부분의 버튼이 있는 메시지 (돈 보내기 등) 이 이에 해당된다
 
-    {
+    attachment = {
         'C': {
             'BUL': [ #버튼 리스트
                 {
@@ -105,3 +105,5 @@
             'WT': ''
         }
     }
+    
+    await chat.channel.sendChat("카카오링크",json.dumps(attachment),71) 
